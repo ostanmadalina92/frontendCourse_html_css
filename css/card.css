@@ -1,0 +1,25 @@
+.eveniment {
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-width: 400px;
+}
+
+.data {
+  font-style: italic;
+  color: #407ab3;
+  font-size: 18px;
+}
+
+.btn{
+  display:inline-block;
+  padding:8px 12px;
+  background:#9d398d;
+  color:#fff;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn:hover{background:#b1ea6f}
+

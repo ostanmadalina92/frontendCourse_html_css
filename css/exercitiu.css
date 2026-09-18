@@ -1,0 +1,23 @@
+body {
+	font-family: 'Trebuchet MS', 'Segoe UI', Tahoma, Arial, sans-serif;
+	background-color: #40E0D0; 
+	color: #002b2b;
+}
+
+h1 {
+  font-size: 24px;
+  color: greenyellow;
+  text-align: center;
+}
+
+a {
+	color: Green;
+	text-decoration:solid;
+	font-weight: 900;
+}
+
+a:hover {
+	color: yellow;
+	text-decoration: underline;
+}
+
