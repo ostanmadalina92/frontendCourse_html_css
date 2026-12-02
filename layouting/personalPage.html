@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Page</title>
+    <link rel="stylesheet" href="./personalPage.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Welcome to MadysMerveilles Official Page</h1>
+    </header>
+
+    <main class="page-grid">
+      <section class="column profile">
+        <h2>About me</h2>
+        <img src="../html/image.jpg" alt="MadysMerveilles" />
+        <p>Welcome to my personal page! I'm excited to share my journey and projects with you.</p>
+        <a class="instagram-link" href="https://www.instagram.com/madysmerveilles/" target="_blank" rel="noopener noreferrer">
+          Follow me on Instagram
+        </a>
+      </section>
+
+      <section class="column hobbies">
+        <h2>My hobbies</h2>
+        <ul class="hobby-list">
+          <li>Photography</li>
+          <li>Travel</li>
+          <li>Music</li>
+          <li>Movies</li>
+          <li>Gardening</li>
+        </ul>
+
+        <h2>Hobbies table</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Hobby</th>
+                <th>Description</th>
+                <th>Preference</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Photography</td>
+                <td>I enjoy capturing special moments and beautiful places</td>
+                <td>Very high</td>
+              </tr>
+              <tr>
+                <td>Travel</td>
+                <td>I love exploring new places and discovering different cultures</td>
+                <td>Very high</td>
+              </tr>
+              <tr>
+                <td>Music</td>
+                <td>I like listening to music and discovering new artists</td>
+                <td>High</td>
+              </tr>
+              <tr>
+                <td>Gardening</td>
+                <td>I enjoy taking care of plants and flowers</td>
+                <td>Moderate</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="column contact">
+        <h2>Contact me</h2>
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" placeholder="Your name" />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Your email" />
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="7" placeholder="Write your message here"></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy;2026 MadysMerveilles</p>
+    </footer>
+  </body>
+</html>

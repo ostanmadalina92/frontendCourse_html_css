@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #15345b;
+  --blue: #4c6f96;
+  --cream: #f5f1e8;
+  --white: #ffffff;
+  --gold: #d6a85f;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #26374a;
+  background: var(--cream);
+}
+
+.site-header,
+.site-footer {
+  padding: 24px 5%;
+  color: var(--white);
+  background: var(--navy);
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 46px);
+}
+
+.page-grid {
+  max-width: 1400px;
+  margin: 32px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1.75fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.column {
+  min-width: 0;
+  padding: 28px;
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: 0 8px 24px rgba(21, 52, 91, 0.1);
+}
+
+.column h2 {
+  margin-top: 0;
+  color: var(--navy);
+  border-bottom: 3px solid var(--gold);
+  padding-bottom: 8px;
+}
+
+.profile img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 6px solid #e8edf3;
+}
+
+.instagram-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  color: var(--white);
+  background: var(--blue);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hobby-list {
+  margin: 0 0 28px;
+  padding-left: 20px;
+}
+
+.hobby-list li {
+  margin: 8px 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #cbd3dc;
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+th {
+  color: var(--white);
+  background: var(--blue);
+}
+
+tr:nth-child(even) td {
+  background: #eef3f7;
+}
+
+.contact form {
+  display: grid;
+  gap: 10px;
+}
+
+.contact label {
+  margin-top: 5px;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bcc8d3;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.contact textarea {
+  resize: vertical;
+}
+
+.contact button {
+  margin-top: 8px;
+  padding: 13px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--white);
+  background: var(--navy);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact button:hover,
+.instagram-link:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.site-footer {
+  margin-top: 32px;
+}
+
+@media (max-width: 1000px) {
+  .page-grid {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .contact {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  .page-grid {
+    grid-template-columns: 1fr;
+    margin: 20px auto;
+    padding: 0 16px;
+  }
+
+  .contact {
+    grid-column: auto;
+  }
+
+  .column {
+    padding: 20px;
+  }
+}
