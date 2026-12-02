@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vremea</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <section class="weather-panel">
+      <div class="panel-header">
+        <form id="city-form">
+          <input id="city-input" type="text" value="Iasi" aria-label="Numele orasului" placeholder="Introdu orasul">
+        </form>
+        <div class="weather-actions">
+          <button id="current-button" type="button">Afiseaza vremea</button>
+          <button id="forecast-button" type="button">Afiseaza prognoza</button>
+        </div>
+      </div>
+
+      <div class="preferences">
+        <label for="temperature-unit">Unitatea temperaturii</label>
+        <select id="temperature-unit" name="temperature-unit">
+          <option value="C">Celsius (°C)</option>
+          <option value="F">Fahrenheit (°F)</option>
+        </select>
+        <span>Preferinta este salvata automat in local storage si cookie.</span>
+      </div>
+
+      <h1>Vremea acum</h1>
+      <p id="location-status" class="location-status" role="status" aria-live="polite">
+        Se incearca detectarea locatiei; intre timp afisam vremea pentru Iasi.
+      </p>
+      <div id="current-weather" class="current-weather">
+        <p class="loading">Se incarca vremea...</p>
+      </div>
+    </section>
+
+    <section class="weather-panel forecast-panel">
+      <h2>Vremea in urmatoarele zile</h2>
+      <div id="forecast-weather" class="forecast-grid">
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
