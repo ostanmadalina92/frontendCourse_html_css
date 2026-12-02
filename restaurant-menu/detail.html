@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalii preparat</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+  <script src="./detail.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html">Bunătăți</a>
+    <nav aria-label="Navigare principală">
+      <a href="./index.html">Meniu</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-content narrow-content">
+    <a class="back-link" href="./index.html">← Înapoi la meniu</a>
+    <p id="detail-status" class="status" role="status">Se încarcă preparatul...</p>
+    <article id="menu-item-detail" class="detail-card" aria-live="polite"></article>
+  </main>
+
+  <footer class="site-footer">Meniu restaurant</footer>
+</body>
+</html>

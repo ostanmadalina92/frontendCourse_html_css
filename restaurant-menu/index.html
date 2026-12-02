@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meniul restaurantului</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+  <script src="./menu.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html">Bunătăți</a>
+    <nav aria-label="Navigare principală">
+      <a class="active" href="./index.html">Meniu</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="page-heading">
+      <p class="eyebrow">GUSTURI ALESE CU GRIJĂ</p>
+      <h1>Meniul nostru</h1>
+      <p>Alege un preparat pentru a vedea detaliile și ingredientele.</p>
+    </section>
+
+    <p id="menu-status" class="status" role="status">Se încarcă meniul...</p>
+    <section id="menu-list" class="menu-grid" aria-label="Preparate" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">Meniu restaurant</footer>
+</body>
+</html>

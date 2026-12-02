@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+  <script src="./contact.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html">Bunătăți</a>
+    <nav aria-label="Navigare principală">
+      <a href="./index.html">Meniu</a>
+      <a class="active" href="./contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-content narrow-content">
+    <section class="page-heading">
+      <p class="eyebrow">SUNTEM AICI PENTRU TINE</p>
+      <h1>Contact</h1>
+      <p>Ai o întrebare sau un mesaj pentru restaurant? Scrie-ne mai jos.</p>
+    </section>
+
+    <form id="contact-form" class="contact-form">
+      <label for="contact-name">Numele tău</label>
+      <input id="contact-name" name="name" type="text" autocomplete="name" required>
+
+      <label for="contact-email">Adresa de email</label>
+      <input id="contact-email" name="email" type="email" autocomplete="email" required>
+
+      <label for="contact-message">Mesaj</label>
+      <textarea id="contact-message" name="message" rows="6" required></textarea>
+
+      <button class="button" type="submit">Trimite mesajul</button>
+      <p id="contact-status" class="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <section class="location-section" aria-labelledby="location-heading">
+      <div>
+        <p class="eyebrow">NE GĂSEȘTI AICI</p>
+        <h2 id="location-heading">Locația restaurantului</h2>
+        <p>Bulevardul Ștefan cel Mare și Sfânt nr. 10–12, Iași</p>
+      </div>
+      <iframe
+        class="location-map"
+        title="Hartă cu locația restaurantului din Iași"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=27.574%2C47.160%2C27.588%2C47.168&layer=mapnik&marker=47.1641923%2C27.5808073"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+      <a
+        class="map-link"
+        href="https://www.google.com/maps/search/?api=1&query=47.1641923%2C27.5808073"
+        target="_blank"
+        rel="noopener noreferrer">
+        Deschide harta
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">Meniu restaurant</footer>
+</body>
+</html>
