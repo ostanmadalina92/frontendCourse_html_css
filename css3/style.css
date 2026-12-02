@@ -1,0 +1,403 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --pink: #ac0067;
+  --bright-pink: #ef0786;
+  --purple: #17054d;
+  --pale-purple: #ddd8ed;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: linear-gradient(135deg, #ad266f 0%, #803b9b 48%, #ad2b70 100%);
+}
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  padding: 32px 31px 33px 32px;
+  display: flex;
+  align-items: stretch;
+}
+
+.intro {
+  width: 29%;
+  padding: 0 20px 0 0;
+}
+
+.intro h1 {
+  margin: 0;
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+}
+
+.intro p {
+  margin: 10px 0 0;
+  font-size: clamp(25px, 2.5vw, 36px);
+  line-height: 1.2;
+}
+
+.contact-card {
+  position: absolute;
+  left: 29.1%;
+  right: 3%;
+  top: 11%;
+  bottom: 3.7%;
+  min-height: 620px;
+  border-radius: 12px;
+  background: #2b116f;
+  box-shadow: 0 14px 26px rgba(18, 2, 55, 0.22);
+  display: grid;
+  grid-template-columns: 47.5% 52.5%;
+  padding: 40px 30px 30px 44px;
+}
+
+.contact-info {
+  position: relative;
+  padding-right: 30px;
+}
+
+.contact-info h2 {
+  margin: 0;
+  font-size: clamp(28px, 2.55vw, 38px);
+  line-height: 1.27;
+  letter-spacing: -0.8px;
+}
+
+.contact-info h2 span {
+  color: #b00070;
+  background: #3a1267;
+  padding: 0 8px 2px;
+  border-radius: 3px;
+  box-shadow: 0 0 18px rgba(226, 0, 124, 0.12);
+}
+
+.details {
+  margin-top: 78px;
+  display: grid;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.details a,
+.details p {
+  width: min(340px, 92%);
+  min-height: 48px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.details .phone {
+  border: 1px solid #e10075;
+  border-radius: 9px;
+  padding: 0 14px;
+}
+
+.detail-icon {
+  color: #df087e;
+  width: 25px;
+  text-align: center;
+  font-size: 17px;
+}
+
+.socials {
+  position: absolute;
+  left: 29px;
+  bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.socials a {
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+.socials .active {
+  width: 40px;
+  height: 40px;
+  background: #a81b73;
+}
+
+.instagram-icon {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #fff;
+  border-radius: 5px;
+}
+
+.instagram-icon::before {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  left: 4px;
+  top: 4px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.instagram-icon::after {
+  content: "";
+  position: absolute;
+  width: 2.5px;
+  height: 2.5px;
+  right: 2.5px;
+  top: 2.5px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.form {
+  position: relative;
+  min-width: 0;
+  height: 100%;
+  border-radius: 13px;
+  padding: 34px 34px 29px;
+  background: #fff;
+  color: #2b116f;
+  box-shadow: 0 12px 24px rgba(20, 5, 65, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.form fieldset {
+  border: 0;
+  margin: 0 0 29px;
+  padding: 0;
+}
+
+.form legend {
+  margin-bottom: 14px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.option span {
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px;
+  border: 1px solid #aaa0ba;
+  border-radius: 6px;
+  color: #aaa4b7;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.option:nth-of-type(1) span {
+  min-width: 125px;
+  padding-inline: 12px;
+}
+
+.option:nth-of-type(2) span {
+  min-width: 122px;
+  padding-inline: 12px;
+}
+
+.option:nth-of-type(3) span {
+  min-width: 125px;
+  padding-inline: 12px;
+}
+
+.option:nth-of-type(4) span {
+  min-width: 120px;
+  padding-inline: 12px;
+}
+
+.option:nth-of-type(5) span {
+  min-width: 61px;
+  padding-inline: 12px;
+}
+
+.option input:checked + span {
+  border-color: #b00070;
+  color: #fff;
+  background: #b00070;
+}
+
+.field {
+  display: block;
+  height: 64px;
+  border-bottom: 1px solid #d5d1db;
+}
+
+.field span {
+  display: block;
+  height: 21px;
+  color: #a60b69;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.field input {
+  width: 100%;
+  height: 42px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #2b116f;
+  font-family: inherit;
+  font-size: 12px;
+  padding: 10px 0 6px;
+}
+
+.field:first-of-type input {
+  border: 0;
+  border-bottom: 2px solid #b00070;
+  height: 30px;
+  padding: 2px 0 5px;
+}
+
+.field input::placeholder {
+  color: #c2bcc9;
+  opacity: 1;
+}
+
+.form button {
+  position: absolute;
+  left: 34px;
+  bottom: 29px;
+  width: 200px;
+  height: 50px;
+  border: 0;
+  border-radius: 10px;
+  background: #b00070;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form button span {
+  margin-right: 10px;
+  transform: rotate(-12deg);
+  display: inline-block;
+}
+
+.logo {
+  position: absolute;
+  left: 31px;
+  bottom: 31px;
+  width: 95px;
+  height: 105px;
+  border: 3px solid #fff;
+  border-radius: 9px;
+  z-index: 3;
+}
+
+.logo .shape {
+  position: absolute;
+  width: 35px;
+  height: 25px;
+  border: 3px solid #fff;
+}
+
+.shape-red,
+.shape-orange,
+.shape-purple,
+.shape-blue {
+  border-radius: 13px;
+}
+
+.shape-red {
+  left: 12px;
+  top: 20px;
+  border-bottom-right-radius: 0;
+}
+
+.shape-orange {
+  right: 12px;
+  top: 20px;
+  border-bottom-left-radius: 0;
+}
+
+.shape-purple {
+  left: 12px;
+  top: 42px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.shape-blue {
+  right: 12px;
+  top: 42px;
+  border-left: 0;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.shape-green {
+  left: 12px;
+  top: 64px;
+  height: 35px;
+  border-radius: 13px;
+  border-top-right-radius: 0;
+}
+
+@media (max-width: 900px) {
+  .page {
+    padding: 24px;
+  }
+
+  .intro {
+    width: 100%;
+  }
+
+  .contact-card {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    margin: 120px 0 0;
+    min-height: auto;
+    grid-template-columns: 1fr;
+    padding: 34px;
+  }
+
+  .contact-info {
+    min-height: 420px;
+  }
+
+  .form {
+    min-height: 520px;
+  }
+
+  .logo {
+    display: none;
+  }
+}

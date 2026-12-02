@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Web Design - Contact Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="page">
+    <aside class="intro">
+      <h1>UI Web Design</h1>
+      <p>Contact Form</p>
+    </aside>
+
+    <div class="logo" aria-label="Figma logo">
+      <span class="shape shape-red"></span>
+      <span class="shape shape-orange"></span>
+      <span class="shape shape-purple"></span>
+      <span class="shape shape-blue"></span>
+      <span class="shape shape-green"></span>
+    </div>
+
+    <section class="contact-card" aria-label="Contact form">
+      <div class="contact-info">
+        <h2>Let&rsquo;s discuss<br>on something <span>cool</span><br>together</h2>
+
+        <div class="details">
+          <a href="mailto:SaulDesign@gmail.com">
+            <span class="detail-icon" aria-hidden="true">✉</span>
+            SaulDesign@gmail.com
+          </a>
+          <a class="phone" href="tel:+123456789">
+            <span class="detail-icon" aria-hidden="true">⌕</span>
+            +123 456 789
+          </a>
+          <p>
+            <span class="detail-icon" aria-hidden="true">●</span>
+            123 Street 456 House
+          </p>
+        </div>
+
+        <nav class="socials" aria-label="Social media">
+          <a href="#" aria-label="Facebook">f</a>
+          <a class="active" href="#" aria-label="Instagram"><span class="instagram-icon"></span></a>
+          <a href="#" aria-label="Twitter">t</a>
+        </nav>
+      </div>
+
+      <form class="form">
+        <fieldset>
+          <legend>I&rsquo;m interested in...</legend>
+          <div class="options">
+            <label class="option">
+              <input type="radio" name="interest" value="ui-ux" checked>
+              <span>UI/UX design</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="interest" value="web">
+              <span>Web design</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="interest" value="graphic">
+              <span>Graphic design</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="interest" value="system">
+              <span>Design system</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="interest" value="other">
+              <span>Other</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <label class="field">
+          <span>Your name</span>
+          <input type="text" placeholder="Your name" aria-label="Your name">
+        </label>
+        <label class="field">
+          <input type="email" placeholder="Your email" aria-label="Your email">
+        </label>
+        <label class="field">
+          <input type="text" placeholder="Your message" aria-label="Your message">
+        </label>
+
+        <button type="submit"><span aria-hidden="true">➤</span> Send Message</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
